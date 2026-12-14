@@ -218,3 +218,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 本项目生成物（AGENTS.md §7）：演示视频、大模型文件与运行数据不进版本控制
+/docs/
+/outputs/
+/data/
+*.mp4
+*.ply
